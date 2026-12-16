@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OCTO-FLOW AI — Local FastAPI</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="brand">
+        <span class="brand-title">OCTO-FLOW AI</span>
+        <span class="meta">Repositorio Local (SQLite) · <span id="api-status">Conectando...</span></span>
+      </div>
+      <div class="actions">
+        <button id="btn-new-globe" class="btn btn-cyan">+ Nuevo Globo</button>
+        <button id="btn-global-cfg" class="btn">Configuración Global</button>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <main class="center-col">
+        <div id="stage" class="stage">
+          <svg id="stage-svg" viewBox="0 0 1000 600" preserveAspectRatio="none"></svg>
+          <div id="nodes-layer"></div>
+          <div id="octopus-hud" class="hud">En reposo</div>
+        </div>
+
+        <section class="timeline">
+          <div class="timeline-head">
+            <span>Monitor de Línea de Tiempo — Enjambre de Medusas</span>
+            <div class="timeline-btns">
+              <button id="btn-pause" class="btn">Pausar</button>
+              <button id="btn-resume" class="btn">Reanudar</button>
+              <button id="btn-stop" class="btn btn-danger">Detener</button>
+            </div>
+          </div>
+          <div id="timeline-tracks" class="timeline-tracks"></div>
+        </section>
+      </main>
+
+      <aside class="chat-panel">
+        <div class="chat-head">
+          <strong>Chat Principal</strong>
+          <small>Usuario ↔ El Pulpo</small>
+        </div>
+        <div id="chat-feed" class="chat-feed"></div>
+        <form id="chat-form" class="chat-form">
+          <input id="chat-input" type="text" placeholder="Escribe una orden para el Pulpo..." required />
+          <button type="submit" class="btn btn-cyan">Enviar</button>
+        </form>
+      </aside>
+    </div>
+  </div>
+
+  <div id="modal-root" class="modal hidden"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "OCTO-FLOW AI",
+  "description": "Sistema autónomo de orquestación multi-agente con El Pulpo arquitecto, enjambre de Medusas programadoras, Globos de IA aislados y repositorio local SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
